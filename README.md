@@ -7,10 +7,10 @@
 
 ## Result
 
-There are linear codes over GF(9) with parameters **[100,12,68]**, **[110,12,76]**,
-**[115,12,80]** and **[123,12,87]**. Each has a minimum distance one larger than the lower
-bound shown in M. Grassl's tables of best known linear codes [1], as retrieved on
-28 November 2026 (UTC).
+We give four explicit dimension-12 linear codes over GF(9) whose minimum distances improve the
+corresponding lower bounds in Grassl’s tables by one as of 28 November 2026. We found no
+earlier public construction attaining these distances at the same lengths and dimension. Six
+further lower-bound improvements follow by puncturing or extension.
 
 | Code | Lower bound in [1] | Entry in [1] dated | Upper bound in [1] | Words of minimum weight | Structure |
 |---|---|---|---|---|---|
