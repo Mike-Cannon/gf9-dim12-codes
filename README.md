@@ -2,7 +2,7 @@
 
 **Author:** Mike Cannon (independent researcher, https://github.com/Mike-Cannon)
 **Date:** 28 November 2026
-**DOI:** (to be assigned)
+**DOI:** [10.5281/zenodo.24632117](https://doi.org/10.5281/zenodo.24632117)
 **Repository:** https://github.com/Mike-Cannon/gf9-dim12-codes
 
 ## Result
